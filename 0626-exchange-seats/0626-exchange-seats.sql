@@ -1,6 +1,7 @@
 # Write your MySQL query statement below
+
 select
-    case
+    case 
         when id % 2 = 1 and id = (select max(id) from Seat)
         then id
         when id % 2 = 1
@@ -8,5 +9,5 @@ select
         else id - 1
     end as id,
     student
-from seat
+from Seat
 order by id
