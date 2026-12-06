@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0561-array-partition) |
+| [0575-distribute-candies](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0575-distribute-candies) |
 | [0605-can-place-flowers](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0648-replace-words) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0500-keyboard-row) |
+| [0575-distribute-candies](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0648-replace-words) |
 | [0819-most-common-word](https://github.com/Rishipatel10/Leetcode_Solutions/tree/master/0819-most-common-word) |
