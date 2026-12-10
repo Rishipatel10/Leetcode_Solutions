@@ -4,6 +4,7 @@ class Solution:
         ans = []
         for i in nums:
             set1.add(i)
+
         for i in range(1,len(nums)+1):
             if i not in set1:
                 ans.append(i)
