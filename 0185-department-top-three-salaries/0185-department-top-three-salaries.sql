@@ -8,8 +8,8 @@ with top_sal as(
 select
     d.name as Department,
     t.name as Employee,
-    t.salary as Salary
+    t.salary
 from top_sal t
 join Department d
 on t.departmentId = d.id
-where rnk <= 3;
+where t.rnk <= 3
