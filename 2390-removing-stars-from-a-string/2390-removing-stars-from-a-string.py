@@ -4,6 +4,6 @@ class Solution:
         for i in range(len(s)):
             if s[i] == '*':
                 ans.pop()
-                continue
-            ans.append(s[i])
+            else:
+                ans.append(s[i])
         return "".join(ans)
