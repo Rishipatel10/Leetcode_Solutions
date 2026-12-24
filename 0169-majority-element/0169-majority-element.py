@@ -1,12 +1,12 @@
 class Solution:
     def majorityElement(self, nums: List[int]) -> int:
-        count = {}
+        freq = {}
         for i in nums:
-            if i in count:
-                count[i] += 1
+            if i in freq:
+                freq[i] += 1
             else:
-                count[i] = 1
+                freq[i] = 1
         n = len(nums) // 2
-        for f , c in count.items():
+        for num , c in freq.items():
             if c > n:
-                return f
+                return num
