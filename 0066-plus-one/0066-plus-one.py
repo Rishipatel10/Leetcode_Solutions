@@ -3,9 +3,9 @@ class Solution:
         s = ""
         for i in range(len(digits)):
             s += str(digits[i])
-        n = int(s) + 1
-        ans = str(n)
-        arr = []
-        for i in range(len(ans)):
-            arr.append(int(ans[i]))
-        return arr
+        ans = int(s) + 1
+        str1 = str(ans)
+        list1 = []
+        for i in range(len(str1)):
+            list1.append(int(str1[i]))
+        return list1
